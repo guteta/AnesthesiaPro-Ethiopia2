@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "AnesthesiaPro Ethiopia",
+  "short_name": "AnesthesiaPro",
+  "description": "Offline-first anesthesia education and workflow toolkit for learning and supervised professional reference. Not a validated clinical decision-support system.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f7fa",
+  "theme_color": "#0b5264",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "education",
+    "medical",
+    "productivity"
+  ]
+}
